@@ -1,92 +1,44 @@
-<h1 align="center">Hi 👋, I'm Nithin</h1>
+<h1 align="center">Hi 👋, I'm Nithin</h1><p align="center">
+  <i>Aspiring Software Engineer • Full Stack Developer • Computer Science Student</i>
+</p><p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=26&duration=3500&pause=1000&color=3BA4F7&center=true&vCenter=true&width=650&lines=Future+Software+Engineer;Full+Stack+Developer;Building+Projects+and+Learning+Everyday;Turning+Ideas+into+Code" />
+</p>---
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?size=28&duration=3500&color=00C2FF&center=true&vCenter=true&width=750&lines=Aspiring+Software+Engineer;Future+Full+Stack+Developer;Passionate+About+Technology;Building+Projects+and+Learning+Everyday" />
-</p>
+About Me
 
----
+Hello 👋
 
-## 🚀 About Me
+I'm Nithin, a Computer Science Engineering student passionate about building modern digital products and learning new technologies.
 
-🎓 Computer Science Engineering Student  
-💻 Passionate about Software Development  
-🌱 Currently learning **Full Stack Development**  
-⚡ Love building useful tech products  
-🎯 Goal: Become a world-class software engineer  
-
----
-
-## 🧠 Tech Stack
-
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,mongodb,python,java,git,github,vscode,linux" />
-
-</p>
+• Currently exploring Full Stack Development
+• Interested in building real-world tech solutions
+• Focused on improving my problem-solving and coding skills
+• Love turning ideas into working software
 
 ---
 
-## 🏆 GitHub Achievements
+Tech Stack
 
-<p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=Nithin21032006&theme=algolia&no-frame=true&margin-w=10&row=1"/>
-</p>
+<p align="center"><img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,mongodb,python,java,git,github,vscode,linux" /></p>---
 
----
+Current Focus
 
-## 📊 GitHub Statistics
-
-<p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Nithin21032006&show_icons=true&theme=algolia&hide_border=true"/>
-
-<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=Nithin21032006&theme=algolia&hide_border=true"/>
-
-</p>
-
-<p align="center">
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nithin21032006&layout=compact&theme=algolia&hide_border=true"/>
-
-</p>
+• Learning modern web technologies
+• Building practical development projects
+• Improving system design thinking
 
 ---
 
-## 📈 Contribution Graph
+Connect With Me
 
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Nithin21032006&theme=react-dark"/>
-
-</p>
-
----
-
-## 🐍 Contribution Snake
-
-<p align="center">
-<img src="https://github.com/Nithin21032006/Nithin21032006/blob/output/github-contribution-grid-snake.svg"/>
-</p>
-
----
-
-## 🌐 Connect With Me
-
-<p align="center">
-
-<a href="#">
+<p align="center"><a href="#">
 <img src="https://skillicons.dev/icons?i=linkedin"/>
-</a>
-
-<a href="#">
+</a><a href="#">
 <img src="https://skillicons.dev/icons?i=instagram"/>
-</a>
-
-<a href="#">
+</a><a href="#">
 <img src="https://skillicons.dev/icons?i=discord"/>
-</a>
+</a></p>---
+
+<p align="center">“Build. Break. Learn. Repeat.”
 
 </p>
-
----
-
