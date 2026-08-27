@@ -28,9 +28,9 @@ Current Focus
 
 Connect With Me
 
-<p align="center"><a href="#">
+<p align="center"><a href="https://www.linkedin.com/in/nithin-d-3a962a343/">
 <img src="https://skillicons.dev/icons?i=linkedin"/>
-</a><a href="https://www.linkedin.com/in/nithin-d-3a962a343/">
+</a><a href="#">
 <img src="https://skillicons.dev/icons?i=instagram"/>
 </a><a href="#">
 <img src="https://skillicons.dev/icons?i=discord"/>
