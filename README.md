@@ -3,9 +3,6 @@
 </p><p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=26&duration=3500&pause=1000&color=3BA4F7&center=true&vCenter=true&width=650&lines=Future+Software+Engineer;Full+Stack+Developer;Building+Projects+and+Learning+Everyday;Turning+Ideas+into+Code" />
 </p>---
-
-About Me
-
 Hello 👋
 
 I'm Nithin, a Computer Science Engineering student passionate about building modern digital products and learning new technologies.
@@ -33,7 +30,7 @@ Connect With Me
 
 <p align="center"><a href="#">
 <img src="https://skillicons.dev/icons?i=linkedin"/>
-</a><a href="#">
+</a><a href="https://www.linkedin.com/in/nithin-d-3a962a343/">
 <img src="https://skillicons.dev/icons?i=instagram"/>
 </a><a href="#">
 <img src="https://skillicons.dev/icons?i=discord"/>
